@@ -1,0 +1,6 @@
+# Ignore raw source frames (site uses optimized dancing-cat.webp)
+assets/overlay/Cat Scuba Dancing*.png
+
+# Ignore unoptimized source copies (site uses *-opt.webp)
+assets/stickers/1792920943135.png
+assets/stickers/final page.png
